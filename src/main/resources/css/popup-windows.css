@@ -1,0 +1,141 @@
+
+/* =========================================
+   ОБЩИЙ СТИЛЬ ВСПЛЫВАЮЩИХ ОКОН
+   ========================================= */
+
+.dialog-pane.popup-dialog {
+    -fx-background-color: #172033;
+    -fx-background-radius: 16;
+    -fx-border-color: #303d55;
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+    -fx-padding: 18;
+}
+
+.popup-dialog .header-panel {
+    -fx-background-color: transparent;
+}
+
+.popup-dialog .header-panel .label {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.popup-dialog .content {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 13px;
+}
+
+.popup-dialog .label {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 13px;
+}
+
+.popup-dialog .text-area {
+    -fx-background-color: #101827;
+    -fx-control-inner-background: #101827;
+    -fx-background-radius: 10;
+    -fx-border-color: #35445e;
+    -fx-border-radius: 10;
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #718096;
+}
+
+.popup-dialog .text-area:focused {
+    -fx-border-color: #648cff;
+    -fx-border-width: 1.5;
+}
+
+.popup-dialog .text-area .content {
+    -fx-background-color: #101827;
+    -fx-background-radius: 10;
+}
+
+.popup-dialog .button {
+    -fx-background-color: #293750;
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9;
+    -fx-padding: 9 19;
+    -fx-cursor: hand;
+}
+
+.popup-dialog .button:hover {
+    -fx-background-color: #3a4b68;
+}
+
+.popup-dialog .button:default {
+    -fx-background-color: #5278e8;
+    -fx-text-fill: white;
+}
+
+.popup-dialog .button:default:hover {
+    -fx-background-color: #648bff;
+}
+
+.popup-dialog .button.danger-button {
+    -fx-background-color: #b9364b;
+    -fx-text-fill: white;
+}
+
+.popup-dialog .button.danger-button:hover {
+    -fx-background-color: #dc465d;
+}
+
+/* =========================================
+   КОНТЕКСТНОЕ МЕНЮ СООБЩЕНИЙ
+   ========================================= */
+
+.context-menu.message-context-menu {
+    -fx-background-color: #1b263a;
+    -fx-background-radius: 12;
+    -fx-border-color: #34435c;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.38), 18, 0.2, 0, 5);
+}
+
+.message-context-menu .menu-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 7;
+    -fx-padding: 9 15;
+    -fx-min-width: 185;
+}
+
+.message-context-menu .menu-item .label {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 13px;
+}
+
+.message-context-menu .menu-item:focused {
+    -fx-background-color: #2d3c56;
+}
+
+.message-context-menu .menu-item:focused .label {
+    -fx-text-fill: white;
+}
+
+/* Удаление в контекстном меню */
+
+.message-context-menu .menu-item.danger-menu-item .label {
+    -fx-text-fill: #ff7185;
+}
+
+.message-context-menu .menu-item.danger-menu-item:focused {
+    -fx-background-color: #492a3a;
+}
+
+.message-context-menu .menu-item.danger-menu-item:focused .label {
+    -fx-text-fill: #ff9aaa;
+}
+
+/* Разделители */
+
+.message-context-menu .separator .line {
+    -fx-border-color: #34435c;
+    -fx-border-width: 0.5 0 0 0;
+}

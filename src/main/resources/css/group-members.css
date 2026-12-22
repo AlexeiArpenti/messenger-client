@@ -1,0 +1,75 @@
+
+.members-root {
+    -fx-background-color: #111c2d;
+}
+
+.members-title {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.members-group-name {
+    -fx-text-fill: #8fa4bf;
+    -fx-font-size: 13px;
+}
+
+.members-section-label {
+    -fx-text-fill: #a9b8ca;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.members-count {
+    -fx-text-fill: #80b5ff;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.members-list {
+    -fx-background-color: #172336;
+    -fx-control-inner-background: #172336;
+    -fx-background-radius: 12px;
+    -fx-border-color: #2c3c53;
+    -fx-border-radius: 12px;
+    -fx-padding: 6px;
+}
+
+.members-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 3px;
+}
+
+.members-list .list-cell:filled:hover {
+    -fx-background-color: #202f45;
+    -fx-background-radius: 9px;
+}
+
+.member-avatar {
+    -fx-min-width: 42px;
+    -fx-min-height: 42px;
+    -fx-pref-width: 42px;
+    -fx-pref-height: 42px;
+    -fx-alignment: center;
+    -fx-background-color: #315b91;
+    -fx-background-radius: 50%;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.member-name {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.member-role {
+    -fx-text-fill: #8295ad;
+    -fx-font-size: 11px;
+}
+
+.members-footer {
+    -fx-text-fill: #71839a;
+    -fx-font-size: 11px;
+}

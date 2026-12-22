@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.messenger.client.controller.GroupMembersController"
+      prefWidth="430"
+      prefHeight="540"
+      spacing="18"
+      styleClass="members-root">
+
+    <padding>
+        <Insets top="25" right="24" bottom="22" left="24"/>
+    </padding>
+
+    <VBox spacing="6">
+        <Label text="Участники группы"
+               styleClass="members-title"/>
+
+        <Label fx:id="groupNameLabel"
+               text="Название группы"
+               styleClass="members-group-name"/>
+    </VBox>
+
+    <HBox alignment="CENTER_LEFT">
+        <Label text="СОСТАВ ГРУППЫ"
+               styleClass="members-section-label"/>
+
+        <Label fx:id="membersCountLabel"
+               text="0 участников"
+               styleClass="members-count"/>
+    </HBox>
+
+    <ListView fx:id="membersList"
+              VBox.vgrow="ALWAYS"
+              styleClass="members-list"/>
+
+    <Label text="Участники этой группы могут обмениваться сообщениями."
+           wrapText="true"
+           styleClass="members-footer"/>
+
+</VBox>

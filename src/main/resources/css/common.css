@@ -1,0 +1,96 @@
+
+/* =========================================
+   ОБЩИЕ СТИЛИ
+   ========================================= */
+
+* {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.text-field {
+    -fx-highlight-fill: #3390ec;
+    -fx-highlight-text-fill: white;
+}
+
+.tooltip {
+    -fx-background-color: #263b50;
+    -fx-text-fill: #f1f5f9;
+    -fx-background-radius: 7px;
+    -fx-font-size: 12px;
+    -fx-padding: 7px 10px;
+}
+
+/* =========================================
+   ОБЩИЕ КНОПКИ
+   ========================================= */
+
+.primary-button {
+    -fx-background-color: #3390ec;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 11px 16px;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #287fcf;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #216bb0;
+}
+
+.primary-button:disabled {
+    -fx-opacity: 0.55;
+}
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #40576c;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-text-fill: #70b5f5;
+    -fx-font-size: 13px;
+    -fx-padding: 12px;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #263b50;
+}
+
+/* =========================================
+   ПОЛОСЫ ПРОКРУТКИ
+   ========================================= */
+
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #465675;
+    -fx-background-radius: 8px;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #7181a3;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.unread-badge {
+    -fx-background-color: #2585e8;
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-min-width: 20px;
+    -fx-min-height: 20px;
+    -fx-alignment: center;
+    -fx-background-radius: 50%;
+    -fx-padding: 2px 6px;
+}

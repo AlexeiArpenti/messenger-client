@@ -1,0 +1,94 @@
+
+/* Верхняя панель окна */
+
+.window-title-bar {
+    -fx-background-color: #111c30;
+    -fx-padding: 0 10 0 16;
+    -fx-spacing: 10;
+    -fx-pref-height: 42px;
+    -fx-min-height: 42px;
+    -fx-max-height: 42px;
+    -fx-border-color: #293750;
+    -fx-border-width: 0 0 1 0;
+}
+
+.window-logo {
+    -fx-text-fill: #7195ff;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+}
+
+.window-title {
+    -fx-text-fill: #e8eef9;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Кнопки управления */
+
+.window-control-button,
+.window-close-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #aab8cc;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-min-width: 38px;
+    -fx-pref-width: 38px;
+    -fx-min-height: 30px;
+    -fx-pref-height: 30px;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.window-control-button:hover {
+    -fx-background-color: #293750;
+    -fx-text-fill: white;
+}
+
+.window-close-button:hover {
+    -fx-background-color: #d94155;
+    -fx-text-fill: white;
+}
+
+.window-bar {
+    -fx-padding: 10 14 10 18;
+    -fx-background-color: #111827;
+    -fx-background-radius: 14 14 0 0;
+    -fx-min-height: 42px;
+}
+
+.window-bar-title {
+    -fx-text-fill: #e5e7eb;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.window-control-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 17px;
+    -fx-min-width: 32px;
+    -fx-min-height: 27px;
+    -fx-cursor: hand;
+    -fx-background-radius: 6px;
+}
+
+.window-control-button:hover {
+    -fx-background-color: #374151;
+}
+
+.window-close-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 19px;
+    -fx-min-width: 32px;
+    -fx-min-height: 27px;
+    -fx-cursor: hand;
+    -fx-background-radius: 6px;
+}
+
+.window-close-button:hover {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+}

@@ -1,0 +1,59 @@
+
+/* Основная панель */
+.context-menu {
+    -fx-background-color: #172336;
+    -fx-background-radius: 11px;
+    -fx-border-color: #30435d;
+    -fx-border-radius: 11px;
+    -fx-border-width: 1px;
+    -fx-padding: 6px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 18, 0.2, 0, 5);
+}
+
+/* Пункты меню */
+.context-menu .menu-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 7px;
+    -fx-padding: 9px 13px;
+    -fx-min-width: 185px;
+}
+
+/* Текст */
+.context-menu .menu-item .label {
+    -fx-text-fill: #e5edf7;
+    -fx-font-size: 13px;
+}
+
+/* Наведение */
+.context-menu .menu-item:focused {
+    -fx-background-color: #293d59;
+}
+
+.context-menu .menu-item:focused .label {
+    -fx-text-fill: white;
+}
+
+/* Иконки */
+.menu-icon {
+    -fx-font-size: 14px;
+    -fx-min-width: 23px;
+    -fx-alignment: center;
+}
+
+/* Иконка удаления */
+.menu-danger-icon {
+    -fx-text-fill: #ff6b75;
+    -fx-font-size: 14px;
+    -fx-min-width: 23px;
+    -fx-alignment: center;
+}
+
+/* Разделитель */
+.context-menu .separator {
+    -fx-padding: 4px 7px;
+}
+
+.context-menu .separator .line {
+    -fx-border-color: #30435d;
+    -fx-border-width: 1px 0 0 0;
+}

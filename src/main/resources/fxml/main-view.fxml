@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Tooltip?>
+<?import javafx.scene.layout.Region?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.messenger.client.controller.MainController"
+            prefWidth="1100"
+            prefHeight="700"
+            styleClass="main-root">
+
+
+    <!-- Собственная верхняя панель окна -->
+    <top>
+        <HBox fx:id="windowBar"
+              alignment="CENTER_LEFT"
+              spacing="10"
+              styleClass="window-title-bar"
+              onMousePressed="#handleWindowPressed"
+              onMouseDragged="#handleWindowDragged"
+              onMouseClicked="#handleWindowDoubleClick">
+
+            <Label text="✦" styleClass="window-logo"/>
+
+            <Label text="ACS Messenger"
+                   styleClass="window-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="—"
+                    onAction="#handleMinimizeWindow"
+                    styleClass="window-control-button"/>
+
+            <Button text="□"
+                    onAction="#handleMaximizeWindow"
+                    styleClass="window-control-button"/>
+
+            <Button text="✕"
+                    onAction="#handleCloseWindow"
+                    styleClass="window-close-button"/>
+        </HBox>
+    </top>
+
+    <!-- Левая панель -->
+    <left>
+        <VBox prefWidth="310"
+              minWidth="280"
+              spacing="14"
+              styleClass="sidebar">
+
+            <padding>
+                <Insets top="22" right="16" bottom="18" left="16"/>
+            </padding>
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label text="✦" styleClass="logo-icon"/>
+                <Label text="ACS Messenger" styleClass="sidebar-title"/>
+            </HBox>
+
+            <Label text="ПОИСК ПОЛЬЗОВАТЕЛЕЙ"
+                   styleClass="section-title"/>
+
+            <HBox spacing="7" alignment="CENTER">
+                <TextField fx:id="userSearchInput"
+                           promptText="Имя или email..."
+                           HBox.hgrow="ALWAYS"
+                           styleClass="search-field"
+                           onAction="#handleSearchUsers"/>
+
+                <Button text="Найти"
+                        onAction="#handleSearchUsers"
+                        styleClass="primary-button"/>
+            </HBox>
+
+            <ListView fx:id="userSearchList"
+                      prefHeight="145"
+                      minHeight="100"
+                      styleClass="user-search-list">
+                <placeholder>
+                    <Label text="Найдите пользователя"
+                           styleClass="placeholder-label"/>
+                </placeholder>
+            </ListView>
+
+            <Button text="+ Создать групповой чат"
+                    onAction="#handleCreateGroupChat"
+                    maxWidth="Infinity"
+                    styleClass="primary-button"/>
+
+            <HBox alignment="CENTER_LEFT">
+                <Label text="ВАШИ ЧАТЫ" styleClass="section-title"/>
+            </HBox>
+
+            <ListView fx:id="chatList"
+                      VBox.vgrow="ALWAYS"
+                      styleClass="chat-list">
+                <placeholder>
+                    <Label text="Пока нет чатов"
+                           styleClass="placeholder-label"/>
+                </placeholder>
+            </ListView>
+
+            <VBox spacing="8" styleClass="profile-panel">
+                <Label text="Вы вошли как"
+                       styleClass="muted-label"/>
+
+                <Label fx:id="usernameLabel"
+                       text="username"
+                       styleClass="username-label"/>
+
+                <HBox alignment="CENTER_LEFT" spacing="6">
+                    <Label fx:id="profileStatusDot"
+                           text="●"
+                           styleClass="status-online"/>
+
+                    <Label fx:id="statusLabel"
+                           text="В сети"
+                           styleClass="user-status-text"/>
+                </HBox>
+
+                <Button text="Выйти из аккаунта"
+                        onAction="#handleLogout"
+                        maxWidth="Infinity"
+                        styleClass="logout-button"/>
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- Центральная область -->
+    <center>
+        <BorderPane styleClass="conversation">
+
+            <top>
+                <HBox alignment="CENTER_LEFT"
+                      spacing="12"
+                      styleClass="conversation-header">
+
+                    <VBox spacing="4">
+                        <Label text="Сообщения"
+                               styleClass="conversation-title"/>
+                        <Label text="Выберите чат, чтобы начать общение"
+                               styleClass="muted-label"/>
+                    </VBox>
+                </HBox>
+            </top>
+
+            <center>
+                <ListView fx:id="messageList"
+                          styleClass="message-list">
+                    <placeholder>
+                        <Label text="Выберите чат"
+                               styleClass="placeholder-label"/>
+                    </placeholder>
+                </ListView>
+            </center>
+
+
+            <bottom>
+                <VBox spacing="0">
+
+                    <!-- Панель ответа -->
+                    <HBox fx:id="replyBox"
+                          visible="false"
+                          managed="false"
+                          alignment="CENTER_LEFT"
+                          spacing="10"
+                          styleClass="reply-preview">
+
+
+                        <VBox spacing="3" HBox.hgrow="ALWAYS">
+                            <Label text="Ответ на сообщение"
+                                   style="-fx-font-weight: bold;
+                      -fx-text-fill: #2196F3;"/>
+
+                            <Label fx:id="replyLabel"
+                                   wrapText="true"
+                                   maxWidth="650"
+                                   style="-fx-text-fill: #333333;"/>
+                        </VBox>
+
+                        <Button text="✕"
+                                onAction="#handleCancelReply"
+                                styleClass="reply-cancel-button"/>
+                    </HBox>
+
+                    <!-- Поле ввода -->
+                    <HBox alignment="CENTER"
+                          spacing="10"
+                          styleClass="message-input-area">
+
+                        <TextField fx:id="messageInput"
+                                   promptText="Напишите сообщение..."
+                                   HBox.hgrow="ALWAYS"
+                                   styleClass="message-input"
+                                   onAction="#handleSendMessage"/>
+
+                        <Button text="📎"
+                                onAction="#handleAttachFile"
+                                styleClass="primary-button">
+                            <tooltip>
+                                <Tooltip text="Прикрепить файл"/>
+                            </tooltip>
+                        </Button>
+
+                        <Button text="Отправить  ➤"
+                                styleClass="primary-button send-button"
+                                onAction="#handleSendMessage"/>
+
+                    </HBox>
+
+                </VBox>
+            </bottom>
+
+        </BorderPane>
+    </center>
+
+</BorderPane>

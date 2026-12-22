@@ -1,0 +1,89 @@
+
+.group-root {
+    -fx-background-color: #111c2d;
+}
+
+.dialog-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+}
+
+.dialog-subtitle {
+    -fx-text-fill: #8e9db2;
+    -fx-font-size: 12px;
+}
+
+.section-label {
+    -fx-text-fill: #a9b8ca;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.group-text-field {
+    -fx-background-color: #202d40;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #8190a5;
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+    -fx-border-color: #2c3c53;
+    -fx-padding: 11px;
+    -fx-font-size: 13px;
+}
+
+.group-text-field:focused {
+    -fx-border-color: #3478f6;
+}
+
+.user-list {
+    -fx-background-color: #172336;
+    -fx-control-inner-background: #172336;
+    -fx-background-radius: 10px;
+    -fx-border-color: #2c3c53;
+    -fx-border-radius: 10px;
+    -fx-padding: 5px;
+}
+
+.user-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-padding: 5px;
+}
+
+.user-list .list-cell:filled:selected {
+    -fx-background-color: #263e5e;
+    -fx-background-radius: 7px;
+}
+
+.user-list .list-cell:filled:hover {
+    -fx-background-color: #202f45;
+    -fx-background-radius: 7px;
+}
+
+.members-count {
+    -fx-text-fill: #80b5ff;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.primary-button {
+    -fx-background-color: #3478f6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 9px;
+    -fx-padding: 11px 18px;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #4588ff;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #2864d5;
+}
+
+.primary-button:disabled {
+    -fx-opacity: 0.6;
+}

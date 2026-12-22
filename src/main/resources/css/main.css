@@ -1,0 +1,259 @@
+
+/* =========================================
+   ГЛАВНОЕ ОКНО
+   ========================================= */
+
+.main-root {
+    -fx-background-color: #0f172a;
+}
+
+/* =========================================
+   ЛЕВАЯ ПАНЕЛЬ
+   ========================================= */
+
+.sidebar {
+    -fx-background-color: #172033;
+    -fx-border-color: transparent #293449 transparent transparent;
+    -fx-border-width: 0 1px 0 0;
+}
+
+.logo-icon {
+    -fx-text-fill: #3390ec;
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+}
+
+.sidebar-title {
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+
+.section-title {
+    -fx-text-fill: #8290a6;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.muted-label {
+    -fx-text-fill: #8290a6;
+    -fx-font-size: 12px;
+}
+
+/* =========================================
+   ПОИСК И ПОЛЯ БОКОВОЙ ПАНЕЛИ
+   ========================================= */
+
+.sidebar .text-field,
+.search-field {
+    -fx-background-color: #222e43;
+    -fx-text-fill: #f1f5f9;
+    -fx-prompt-text-fill: #77869e;
+    -fx-background-radius: 10px;
+    -fx-border-color: #34435d;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-padding: 11px 13px;
+    -fx-font-size: 13px;
+}
+
+.sidebar .text-field:focused,
+.search-field:focused {
+    -fx-border-color: #3390ec;
+    -fx-background-color: #25334b;
+}
+
+/* =========================================
+   КНОПКА ОТПРАВКИ
+   ========================================= */
+
+.send-button {
+    -fx-background-color: #3390ec;
+    -fx-padding: 13px 20px;
+    -fx-font-size: 13px;
+    -fx-background-radius: 12px;
+}
+
+.send-button:hover {
+    -fx-background-color: #4da3f5;
+}
+
+/* =========================================
+   СПИСОК ЧАТОВ И ПОЛЬЗОВАТЕЛЕЙ
+   ========================================= */
+
+.chat-list,
+.user-search-list {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-control-inner-background: #172033;
+    -fx-border-color: transparent;
+    -fx-padding: 4px;
+}
+
+.chat-list .list-cell,
+.user-search-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #dbe4f0;
+    -fx-padding: 11px;
+    -fx-font-size: 13px;
+}
+
+.chat-list .list-cell:filled:hover,
+.user-search-list .list-cell:filled:hover {
+    -fx-background-color: #263b50;
+}
+
+.chat-list .list-cell:filled:selected,
+.user-search-list .list-cell:filled:selected {
+    -fx-background-color: #294b70;
+    -fx-text-fill: white;
+}
+
+.chat-name {
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.chat-type {
+    -fx-text-fill: #8290a6;
+    -fx-font-size: 11px;
+}
+
+.chat-preview {
+    -fx-text-fill: #8290a6;
+    -fx-font-size: 11px;
+}
+
+.chat-time {
+    -fx-text-fill: #8290a6;
+    -fx-font-size: 10px;
+}
+
+.chat-cell {
+    -fx-background-color: transparent;
+}
+
+.placeholder-label {
+    -fx-text-fill: #75839a;
+    -fx-font-size: 13px;
+}
+
+.user-search-list .label,
+.user-search-label {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 12px;
+}
+
+.user-search-list .button {
+    -fx-background-color: #294b70;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.user-search-list .button:hover {
+    -fx-background-color: #356b9e;
+}
+
+.user-search-row {
+    -fx-alignment: center-left;
+}
+
+/* =========================================
+   ПРОФИЛЬ ПОЛЬЗОВАТЕЛЯ
+   ========================================= */
+
+.profile-panel {
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #25334b,
+            #1e2a40
+    );
+    -fx-background-radius: 14px;
+    -fx-padding: 15px;
+    -fx-border-color: #394963;
+    -fx-border-radius: 14px;
+}
+
+.username-label {
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.online-label {
+    -fx-text-fill: #4ade80;
+    -fx-font-size: 11px;
+}
+
+.logout-button {
+    -fx-background-color: #303e58;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+    -fx-border-color: #43516b;
+    -fx-padding: 10px 14px;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: #7f3545;
+    -fx-border-color: #a34b5c;
+    -fx-text-fill: white;
+}
+
+/* =========================================
+   ОКНО ПЕРЕПИСКИ
+   ========================================= */
+
+.conversation {
+    -fx-background-color: #0f172a;
+}
+
+.conversation-header {
+    -fx-background-color: #172033;
+    -fx-padding: 20px 25px;
+    -fx-border-color: transparent transparent #293449 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.conversation-title {
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+}
+
+.welcome-title {
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+}
+
+
+/* Индикаторы онлайн и офлайн */
+
+.status-online {
+    -fx-text-fill: #35d07f;
+    -fx-font-size: 12px;
+}
+
+.status-offline {
+    -fx-text-fill: #858e9b;
+    -fx-font-size: 12px;
+}
+
+.user-status-text {
+    -fx-text-fill: #9ba9b8;
+    -fx-font-size: 11px;
+}
+
+.user-search-label {
+    -fx-text-fill: #edf3fa;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}

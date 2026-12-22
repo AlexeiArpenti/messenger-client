@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.messenger.client.controller.AuthController"
+            prefWidth="900"
+            prefHeight="600"
+            styleClass="auth-root">
+
+    <top>
+        <HBox fx:id="windowBar"
+              alignment="CENTER_LEFT"
+              spacing="12"
+              styleClass="auth-window-bar">
+
+            <Label text="✦"
+                   styleClass="window-logo"/>
+
+            <Label text="ACS Messenger"
+                   styleClass="window-bar-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="—"
+                    onAction="#handleMinimize"
+                    styleClass="window-control-button"/>
+
+            <Button text="×"
+                    onAction="#handleClose"
+                    styleClass="window-close-button"/>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true"
+                    fitToHeight="true"
+                    hbarPolicy="NEVER"
+                    vbarPolicy="AS_NEEDED"
+                    styleClass="auth-scroll-pane">
+
+            <content>
+                <VBox alignment="CENTER"
+                      spacing="0"
+                      styleClass="auth-content">
+
+                    <VBox fx:id="authCard"
+                          alignment="CENTER"
+                          spacing="13"
+                          maxWidth="440"
+                          prefWidth="400"
+                          styleClass="auth-card">
+
+                        <Label text="ACS"
+                               styleClass="logo"/>
+
+                        <Label fx:id="titleLabel"
+                               text="ACS Messenger"
+                               styleClass="title"/>
+
+                        <Label fx:id="subtitleLabel"
+                               text="Общайтесь без границ"
+                               styleClass="subtitle"/>
+
+                        <VBox spacing="9"
+                              maxWidth="320"
+                              prefWidth="320">
+
+                            <Label text="Имя пользователя"
+                                   styleClass="field-label"/>
+
+                            <TextField fx:id="usernameField"
+                                       promptText="Введите имя пользователя"
+                                       styleClass="input-field"/>
+
+                            <VBox fx:id="emailBox"
+                                  spacing="9"
+                                  visible="false"
+                                  managed="false">
+
+                                <Label text="Электронная почта"
+                                       styleClass="field-label"/>
+
+                                <TextField fx:id="emailField"
+                                           promptText="example@mail.com"
+                                           styleClass="input-field"/>
+                            </VBox>
+
+                            <Label text="Пароль"
+                                   styleClass="field-label"/>
+
+                            <PasswordField fx:id="passwordField"
+                                           promptText="Введите пароль"
+                                           styleClass="input-field"/>
+
+                            <VBox fx:id="confirmPasswordBox"
+                                  spacing="9"
+                                  visible="false"
+                                  managed="false">
+
+                                <Label text="Повторите пароль"
+                                       styleClass="field-label"/>
+
+                                <PasswordField fx:id="confirmPasswordField"
+                                               promptText="Повторите пароль"
+                                               styleClass="input-field"/>
+                            </VBox>
+
+                            <Label fx:id="errorLabel"
+                                   wrapText="true"
+                                   minHeight="18"
+                                   styleClass="error-label"/>
+
+                            <Button fx:id="loginButton"
+                                    text="Войти"
+                                    onAction="#handleLogin"
+                                    maxWidth="Infinity"
+                                    style="-fx-background-color: #3390ec; -fx-text-fill: white; -fx-font-weight: bold;"
+                                    styleClass="primary-button auth-primary-button"/>
+
+                            <Button fx:id="switchModeButton"
+                                    text="Создать аккаунт"
+                                    onAction="#openRegistration"
+                                    maxWidth="Infinity"
+                                    styleClass="secondary-button"/>
+                        </VBox>
+                    </VBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+    <!-- Нижняя подпись -->
+    <bottom>
+        <HBox alignment="CENTER"
+              styleClass="auth-footer">
+
+            <Label text="ACS Messenger  •  Desktop Edition"
+                   styleClass="footer-label"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
