@@ -38,7 +38,7 @@ public class AuthService {
         }
 
         throw new Exception(
-                "Ошибка сервера. Код: " + response.statusCode()
+                getErrorMessage(response, "Ошибка входа.")
         );
     }
 
@@ -67,18 +67,37 @@ public class AuthService {
 
         if (status == 409) {
             throw new Exception(
-                    "Пользователь с таким именем или email уже существует"
-            );
-        }
-
-        if (status == 400) {
-            throw new Exception(
-                    "Проверьте введённые данные. Возможно, они некорректны."
+                    getErrorMessage(
+                            response,
+                            "Пользователь с таким именем или email уже существует."
+                    )
             );
         }
 
         throw new Exception(
-                "Ошибка регистрации. Код: " + status
+                getErrorMessage(response, "Ошибка регистрации.")
         );
+    }
+
+    private String getErrorMessage(
+            HttpResponse<String> response,
+            String fallback
+    ) {
+        try {
+            JsonNode root = objectMapper.readTree(response.body());
+
+            JsonNode message = root.get("message");
+
+            if (message != null
+                    && !message.isNull()
+                    && !message.asText().isBlank()) {
+                return message.asText();
+            }
+
+        } catch (Exception ignored) {
+            // Если ответ не является JSON, используем запасное сообщение.
+        }
+
+        return fallback;
     }
 }
